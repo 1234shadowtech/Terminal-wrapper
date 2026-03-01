@@ -1,0 +1,15 @@
+{
+    "aliases": {
+        "append": "cd water",
+        "show": "ls",
+        "mn": "docker compose -f docker-compose.local.custom.yml up" 
+    },
+    "restricted": {
+        "rm": "Deletion is prohibited!",
+        "format": "Disk formatting not allowed!"
+    },
+    "warnings": {
+
+        "ping": "Network traffic will be generated."
+    }
+}
